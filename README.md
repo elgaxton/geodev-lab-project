@@ -181,3 +181,5 @@ Thank you for the good work so far
 ![Week 9 Screenshot](https://github.com/elgaxton/geodev-lab-project/blob/main/Week09.png)
 [Week 9 summary.py Python file](https://github.com/elgaxton/geodev-lab-project/blob/main/summary.py)
 
+## Month 3: Geospatial Python Authomation
+- Week 10: Loaded Geopandas, joined and mapped my layer in code
