@@ -183,3 +183,4 @@ Thank you for the good work so far
 
 ## Month 3: Geospatial Python Authomation
 - Week 10: Loaded Geopandas, joined and mapped my layer in code
+- Week 11: CRS and Spatial Operations. Reprojected to EPSG:32631 and measured facility reach
