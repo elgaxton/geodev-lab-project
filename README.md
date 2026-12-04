@@ -185,3 +185,4 @@ Thank you for the good work so far
 - Week 10: Loaded Geopandas, joined and mapped my layer in code
 - Week 11: CRS and Spatial Operations. Reprojected to EPSG:32631 and measured facility reach
 - Week 12: Rasters with Rasterio: Calculaing NVDI and Zonal Statistics
+- Week 13: Batch Processing with error handling and logs
