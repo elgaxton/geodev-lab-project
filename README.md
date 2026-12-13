@@ -186,3 +186,4 @@ Thank you for the good work so far
 - Week 11: CRS and Spatial Operations. Reprojected to EPSG:32631 and measured facility reach
 - Week 12: Rasters with Rasterio: Calculaing NVDI and Zonal Statistics
 - Week 13: Batch Processing with error handling and logs
+- Week 14: GIS Analysis Pipeline in Python Raw Data to Map
